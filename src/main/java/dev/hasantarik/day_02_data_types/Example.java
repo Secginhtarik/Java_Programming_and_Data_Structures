@@ -9,7 +9,7 @@ public class Example {
 
         int Toplam_Meyve = portakal + mandalina + karpuz;
         IO.println(Toplam_Meyve);
-        
+
 
 
     }
