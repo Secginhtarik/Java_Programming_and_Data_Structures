@@ -46,7 +46,7 @@ public class Data_Types_transformers {
 
             Integer.parseInt(ornek);
             Double.parseDouble(ornek);
-            
+
 
 
 
