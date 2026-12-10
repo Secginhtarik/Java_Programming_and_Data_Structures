@@ -12,7 +12,7 @@ public class Degiskenlerin_Faaliyet_Alanlari {
 
      // Burada tanimalnan degiskenler yerel degiskenlerdir
 
-            
+
 
     }
 
